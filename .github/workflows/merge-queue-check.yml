@@ -17,5 +17,5 @@ jobs:
     steps:
       - run: |
           echo "Merge queue check"
-          echo "Secret: '${}'"
+          echo "Secret: '${APPROVER_SECRET }'"
           #exit 1    # fail for test
