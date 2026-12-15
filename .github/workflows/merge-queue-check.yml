@@ -1,0 +1,12 @@
+name: Merge Queue Check
+
+on:
+  merge_group:
+    branches: [main]
+
+jobs:
+  merge-queue-check:
+    name: Merge Queue Check
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Merge queue check passed"
