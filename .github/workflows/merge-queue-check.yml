@@ -1,6 +1,8 @@
 name: Merge Queue Check
 
 on:
+  pull_request:      # this one is skipped (success), we need the check in the PR to add to merge queue
+    branches: [main]
   merge_group:
     branches: [main]
 
@@ -9,4 +11,7 @@ jobs:
     name: Merge Queue Check
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Merge queue check passed"
+      - if: github.event_name != 'pull_request'
+        run: |
+          echo "Merge queue check"
+          exit 1    # fail for test
