@@ -14,4 +14,4 @@ jobs:
       - if: github.event_name != 'pull_request'
         run: |
           echo "Merge queue check"
-          exit 1    # fail for test
+          #exit 1    # fail for test
