@@ -12,7 +12,10 @@ jobs:
     name: Merge Queue Check
     runs-on: ubuntu-latest
     environment: approver
+    env:
+      APPROVER_SECRET: ${{ secrets.APPROVER_SECRET }}
     steps:
       - run: |
           echo "Merge queue check"
+          echo "Secret: '${APPROVER_SECRET}'"
           #exit 1    # fail for test
