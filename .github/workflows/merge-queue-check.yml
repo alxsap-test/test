@@ -8,10 +8,11 @@ on:
 
 jobs:
   merge-queue-check:
+    if: github.event_name != 'pull_request'
     name: Merge Queue Check
     runs-on: ubuntu-latest
+    environment: approver
     steps:
-      - if: github.event_name != 'pull_request'
-        run: |
+      - run: |
           echo "Merge queue check"
           #exit 1    # fail for test
