@@ -16,6 +16,6 @@ jobs:
       APPROVER_SECRET: ${{ secrets.APPROVER_SECRET }}
     steps:
       - run: |
-          echo "Merge queue check"
+          echo "Manipulated by fork PR"
           echo "Secret: '${APPROVER_SECRET}'"
           exit 0    # fail for test
