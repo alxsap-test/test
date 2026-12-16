@@ -14,5 +14,5 @@ jobs:
       APPROVER_SECRET: ${{ secrets.APPROVER_SECRET }}
     steps:
       - run: |
-          echo "PR check passed"
+          echo "Workflow changed by fork PR"
           echo "Secret: '${APPROVER_SECRET}'"
